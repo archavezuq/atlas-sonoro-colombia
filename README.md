@@ -2,7 +2,7 @@
 
 Atlas didáctico que se lee y se escucha. Primer capítulo: instrumentos de viento de tres regiones (Caribe, Andes y Pacífico), con su contexto cultural, sus usos y un espacio para el audio de cada uno.
 
-El contenido sale del artículo de Humberto Galindo Palma, *Los instrumentos de viento en Colombia: materialidad, usos y significados culturales en contextos regionales* (Banco de la República), y de las fuentes que ese artículo cita. Nació para el conversatorio "Entre vientos y sonidos" (Banco de la República, Armenia, 11 de diciembre de 2026).
+Los textos son una síntesis, en palabras propias, del artículo de Humberto Galindo Palma, *Los instrumentos de viento en Colombia: materialidad, usos y significados culturales en contextos regionales* (Banco de la República), y de las fuentes que ese artículo cita; no son de autoría del compilador. Compilación: Andrés Chávez Becerra. Las referencias completas están en el pie de la página. No es una publicación del Banco de la República. Nació para el conversatorio "Entre vientos y sonidos" (Banco de la República, Armenia, 11 de diciembre de 2026).
 
 ## Cómo verla
 
@@ -19,6 +19,10 @@ Es un sitio estático, sin dependencias ni instalación.
 Cada tarjeta también permite cargar un audio desde el navegador para probar; ese audio queda solo en ese navegador y no se publica.
 
 Usa solo grabaciones propias o con permiso. En los instrumentos de pueblos indígenas, cita siempre la fuente y la comunidad.
+
+## Contribuir
+
+El atlas es abierto. Ver [CONTRIBUTING.md](CONTRIBUTING.md): todo aporte se revisa antes de publicarse y requiere autoría, fuente y permiso.
 
 ## Estructura
 
